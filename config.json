@@ -1,0 +1,12 @@
+{
+  "categories": [
+    "\uc5ec\ud589",
+    "\uc74c\uc2dd",
+    "\ucde8\ubbf8",
+    "\uc601\uc218\uc99d",
+    "\ud559\ud68c"
+  ],
+  "fallback_category": "\uae30\ud0c0",
+  "fallback_feature": "\ubbf8\ubd84\ub958",
+  "confidence_threshold": 0.55
+}
